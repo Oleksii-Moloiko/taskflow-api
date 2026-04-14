@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+alembic/versions/*.pyc
+.ruff_cache/
